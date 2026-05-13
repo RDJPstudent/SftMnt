@@ -1,6 +1,8 @@
 import pytest
 from functions import add, minus
+# Unit Testing is
 # Unit Testing is Testing bhvr of function, module, component
+# If you ain't testing bhvr, you aint testing
 '''
 This is to test the functions!
 '''
