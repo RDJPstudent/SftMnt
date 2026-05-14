@@ -6,6 +6,8 @@ def test_simple_list(simple_list):
     assert 3 in simple_list
 
 # asserting values to keys in dictionary
+@pytest.mark.example
 def test_simple_dict(simple_dict):
     assert simple_dict["name"] == "Jordon"
     assert simple_dict["age"] == 99
+    # ^ 
