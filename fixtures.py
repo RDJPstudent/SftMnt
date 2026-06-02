@@ -11,3 +11,5 @@ def simple_list():
 @pytest.fixture
 def simple_dict(): #Key-value pair is a dict (dictionary)
     return {"name": "Jordon", "age": 99}
+''' fixtures hold data '''
+# Markers are to mark what to test

@@ -16,3 +16,5 @@ def test_minus():
         assert result == 3
 
 # AAA-pattern: Arrange, Action (Invoke), Assert.
+# Create a fixture to reduce exessive coding. It's a function. 
+# We are returning a data structurev .
