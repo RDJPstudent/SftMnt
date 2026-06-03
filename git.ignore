@@ -1,0 +1,49 @@
+Test plan
+- High-level summary (1-2 pages) ^
+Objective
+ŝtrategy risk-based, incremental, non,
+ resource - QA team, walkthrough
+ ,
+  time management, assigned roles, budgeting, 
+entry and exit criteria (when tsting can begin, exit is metrics),
+ Define Scope, Risk + Mitigation plan
+Schedule
+Milestones
+Deliverables
+
+Functions, the main features.
+Hardware + Softwares used, like a Testing Application. Jest or PyTest. Jira +
+
+- Defect report (1 page)
+
+
+
+
+
+
+Statement Coverage
+Statement = Number of executable Statements / Total number of Statements * 100
+Statement coverage is the actual lines being utilized in a code-bloc
+Percentage based test coverage CAN be decieving
+(Weakest level of coverage)
+-What is covered?
+    Unused Statements 
+    Dead code  
+    Unused Branches
+    Missing Statements
+
+Decision Coverage
+Reports the TRUE or FALSE outcomes.
+Decision Coverage = Number of Decisions Outcomes Exercised / Total Number of Decision Outcomes
+If/Switch/Ternary
+
+
+Branch Coverage
+Every outcome from code module statement or loop is tested.
+Branch Coverage is like Decision Coverage, but more 
+Includes implicit code (Print, return, etc.)
+
+Toggle Coverage
+
+
+FSM Coverage
