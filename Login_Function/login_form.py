@@ -6,41 +6,41 @@ class LoginForm:
     MIN_PASSWORD_LENGTH = 8
     MAX_PASSWORD_LENGTH = 15
 
-    def __init__(self):
-        self.errors: List[str] = []
+    def __init__():
+        errors: List[str] = []
 
-    def validate_email(self, email: str) -> bool:
+    def validate_email(email: str) -> bool:
         if not email:
-            self.errors.append("Email is required.")
+            errors.append("Email is required.")
             return False
 
         pattern = r"^[\w\.-]+@[\w\.-]+\.\w+$"
         if not re.match(pattern, email):
-            self.errors.append("Invalid email format.  Please try again")
+            errors.append("Invalid email format.  Please try again")
             return False
 
         return True
 
-    def validate_password(self, password: str) -> bool:
+    def validate_password(password: str) -> bool:
         if not password:
-            self.errors.append("Password is required.")
+            errors.append("Password is required.")
             return False
 
-        if len(password) < self.MIN_PASSWORD_LENGTH:
-            self.errors.append(
-                f"Password has to be a minimum of {self.MIN_PASSWORD_LENGTH}"
+        if len(password) < MIN_PASSWORD_LENGTH:
+            errors.append(
+                f"Password has to be a minimum of {MIN_PASSWORD_LENGTH}"
             )
             return False
 
-        if len(password) > self.MAX_PASSWORD_LENGTH:
-            self.errors.append(
-                f"Password has to be a maximum of {self.MAX_PASSWORD_LENGTH}"
+        if len(password) > MAX_PASSWORD_LENGTH:
+            errors.append(
+                f"Password has to be a maximum of {MAX_PASSWORD_LENGTH}"
             )
             return False
 
         pattern = r"[A-Z]"
         if not re.match(pattern, password):
-            self.errors.append("Password must contain at least one uppercase letter.")
+            errors.append("Password must contain at least one uppercase letter.")
             return False
 
         return True
@@ -74,3 +74,5 @@ print("=" * 50)
 
 if __name__ == "__main__":
     main()
+
+    #Parametrize turns variables into an argument 

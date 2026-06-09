@@ -3,11 +3,11 @@ from login_form import LoginForm
 
 #Fresh form for each test
 @pytest.fixture
-def form(self):
+def form():
     return LoginForm()
 
-#setup the paramttrized test data for Email Validation
-@pytest.mark.parametrized("email", [
+#setup the parametrized test data for Email Validation
+@pytest.mark.parametrize("email", [
     "user@example.com",
     "23456Sharo@example.com",
     "user@crypto.co",
@@ -24,4 +24,29 @@ def form(self):
     "customer.support@example.com",
     "dev_team@startup.tech"
 ])
+# Assemble, action, assert
 #validation function is recieving the arguments above
+#Positive
+def test_valid_email(form, email):
+    assert LoginForm.validate_email(form, email) is True
+
+#Negative
+def test_valid_email(form, email):
+    assert LoginForm.validate_email(form, email) is False
+
+@pytest.mark.parametrize("email", [
+    "su4^%U.comm",
+    ""
+])
+
+@pytest.mark.parametrize("password", [
+    "Password123",
+    "JohnB",
+    "MyStrongPass1",
+    "UpperCase3"
+])
+
+# test the validation
+
+def test_valid_password(form, password):
+    assert LoginForm.validate_email(form, password) is True
