@@ -7,7 +7,7 @@ import requests
 # Function under test
 def get_user_data(user_id):
     #sends an api request to an endpoint
-    response = requests.get(f'https://api.example.com/users/{user-id}')
+    response = requests.get(f'https://api.example.com/users/{user_id}')
     return response.json()
 # In this example, we care about the response
 
@@ -35,7 +35,7 @@ class TestGetUserData(unittest.TestCase):
         user_data = get_user_data(1)
         
         #Verify 'request.get' has been called with the correct URL
-        mock_get.assert_called_with('api.example.com/users/1')
+        mock_get.assert_called_with('https://api.example.com/users/1')
         # Mock is from the assertion class, or vice verse, we needo refinement.
         # A test class should be a Test Suite.
 
